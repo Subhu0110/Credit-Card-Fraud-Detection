@@ -23,6 +23,11 @@ The objective of this project is to build an effective fraud detection system ca
 
   * `0` → Genuine Transaction
   * `1` → Fraudulent Transaction
+  * The dataset used in this project is the **Credit Card Fraud Detection** dataset.
+
+* Due to GitHub's 100 MB file size limit, the dataset is not included in this repository.
+
+* You can download it from Kaggle and place `creditcard.csv` in the project root before running the notebook.
 
 ### Class Distribution
 
